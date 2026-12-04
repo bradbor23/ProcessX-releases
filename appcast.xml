@@ -3,6 +3,14 @@
     <channel>
         <title>ProcessX</title>
         <item>
+            <title>0.2.7</title>
+            <pubDate>Fri, 04 Dec 2026 11:53:53 -0800</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/bradbor23/ProcessX-releases/releases/download/v0.2.7/ProcessX-0.2.7.zip" length="8948610" type="application/octet-stream" sparkle:edSignature="Rdl7b9NtdMFwQBu2lAEb8zU8chhi8xyWOTtgq05tv8+LYxPCNP9+bWKESNEL4+e8kCiXLPq1v8F8mRg04eqtCQ=="/>
+        </item>
+        <item>
             <title>0.2.6</title>
             <pubDate>Sat, 17 Oct 2026 09:32:33 -0700</pubDate>
             <sparkle:version>8</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/bradbor23/ProcessX-releases/releases/download/v0.2.5/ProcessX-0.2.5.zip" length="8785273" type="application/octet-stream" sparkle:edSignature="vj9hU1DvyPJpP1vAnWsSfWbJOwpUS5ZzFeg0hUHDoJ89jOQp0TH0aD3k8In+fFKk16rJjJwhkF8yA0an3JY1DA=="/>
-        </item>
-        <item>
-            <title>0.2.4</title>
-            <pubDate>Tue, 22 Sep 2026 22:56:57 -0700</pubDate>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/bradbor23/ProcessX-releases/releases/download/v0.2.4/ProcessX-0.2.4.zip" length="8713017" type="application/octet-stream" sparkle:edSignature="SsbKpmh0WFxXmo9Aso6rcsdUdpKG8LivmyFVKxWvnRYZcxaKO4+0JRchzxbHO+c5o8TE13/lPtr5obi/6Qz1CA=="/>
         </item>
     </channel>
 </rss>
